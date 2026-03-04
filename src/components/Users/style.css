@@ -1,0 +1,22 @@
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.block {
+    background: rgb(170, 84, 236);
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    width: 250px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.block:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(170, 84, 236, 0.4);
+}
